@@ -23,23 +23,6 @@ I only test systems I'm authorised to test...really?? just joking...
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-{## Hi there 👋
-
 <!--
 **PrtScrF12/PrtScrF12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -54,4 +37,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-}
+
